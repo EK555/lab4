@@ -302,6 +302,6 @@ alembic downgrade -1
 ```
 ### Документация API
 После запуска приложения документация доступна по адресам:
-•	Swagger UI: http://localhost:8000/api/docs
-•	ReDoc: http://localhost:8000/api/redoc
+-	Swagger UI: http://localhost:8000/api/docs
+-	ReDoc: http://localhost:8000/api/redoc
 
